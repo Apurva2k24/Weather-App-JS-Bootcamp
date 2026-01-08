@@ -1,0 +1,239 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+h1 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+#title {
+    margin-bottom: 40px;
+}
+
+.input {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+input[type="text"] {
+    padding: 12px 20px;
+    border: 2px solid #ffffff;
+    border-radius: 25px;
+    font-size: 1em;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.9);
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus {
+    outline: none;
+    background: #ffffff;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+    transform: scale(1.02);
+}
+
+input[type="text"]::placeholder {
+    color: #999;
+}
+
+input[type="submit"] {
+    padding: 12px 40px;
+    border: none;
+    border-radius: 25px;
+    background: #ff6b6b;
+    color: white;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    width: 100%;
+}
+
+input[type="submit"]:hover {
+    background: #ff5252;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+input[type="submit"]:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.display {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 30px;
+    width: 100%;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+    margin-bottom: 30px;
+}
+
+.name {
+    font-size: 2em;
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.display p {
+    padding: 12px;
+    margin: 10px 0;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 10px;
+    font-size: 1.1em;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.display p:hover {
+    transform: translateX(5px);
+}
+
+.temp {
+    font-size: 1.3em !important;
+    font-weight: bold;
+}
+
+.humidity {
+    background: linear-gradient(135deg, #00d4ff 0%, #0099ff 100%);
+}
+
+.windspeed {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.description {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        max-width: 100%;
+        padding: 0 15px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    #title {
+        margin-bottom: 25px;
+    }
+
+    input[type="text"] {
+        width: 100%;
+    }
+
+    .input {
+        width: 100%;
+        gap: 12px;
+    }
+
+    input[type="submit"] {
+        width: 100%;
+    }
+
+    .display {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .name {
+        font-size: 1.6em;
+    }
+
+    .display p {
+        font-size: 1em;
+        padding: 10px;
+        margin: 8px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        max-width: 100%;
+        padding: 0;
+    }
+
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 1.5em;
+    }
+
+    #title {
+        margin-bottom: 20px;
+    }
+
+    .input {
+        width: 100%;
+        gap: 10px;
+        padding: 0;
+    }
+
+    input[type="text"] {
+        width: 100%;
+        padding: 10px 15px;
+        font-size: 16px;
+    }
+
+    input[type="submit"] {
+        width: 100%;
+        padding: 10px 20px;
+    }
+
+    .display {
+        width: 100%;
+        padding: 20px;
+        margin: 0 0 20px 0;
+    }
+
+    .name {
+        font-size: 1.3em;
+        margin-bottom: 15px;
+    }
+
+    .display p {
+        font-size: 0.95em;
+        padding: 8px;
+        margin: 6px 0;
+    }
+}
